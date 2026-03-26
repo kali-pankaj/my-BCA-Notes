@@ -1,0 +1,381 @@
+📘 Artificial Intelligence (AI)
+🔹 1. Introduction to Artificial Intelligence
+
+Artificial Intelligence (AI) is the simulation of human intelligence in machines.
+It enables systems to learn, reason, and make decisions.
+AI uses algorithms and data for problem-solving.
+It is used in automation and smart systems.
+Important in modern technology.
+
+🔹 2. Background and Applications of AI
+
+AI evolved from computer science, mathematics, and cognitive science.
+Early AI focused on problem-solving and symbolic reasoning.
+Applications include healthcare, robotics, finance, and gaming.
+Used in speech recognition and recommendation systems.
+Widely used in daily life technologies.
+
+🔹 3. Turing Test Approach
+
+The Turing Test was proposed by Alan Turing.
+It tests whether a machine can imitate human intelligence.
+If a human cannot distinguish machine from human, it passes.
+Focuses on behavior rather than internal processing.
+Used to evaluate AI systems.
+
+🔹 4. Rational Agent Approach
+
+This approach defines AI as rational behavior.
+An agent acts to achieve the best outcome.
+Decisions are based on logic and available information.
+Focuses on optimal performance.
+Widely used in modern AI systems.
+
+🔹 5. Introduction to Intelligent Agents
+
+An intelligent agent is an entity that perceives and acts.
+It interacts with its environment using sensors and actuators.
+Agents aim to achieve specific goals.
+They can be simple or complex systems.
+Used in robotics and software systems.
+
+🔹 6. Structure of Intelligent Agents
+
+Agent structure consists of architecture and program.
+Architecture includes hardware or software platform.
+Program defines agent behavior.
+Sensors collect input, actuators perform actions.
+Together they enable intelligent functioning.
+
+🔹 7. Behavior of Intelligent Agents
+
+Agent behavior is determined by percepts and actions.
+It follows rules or learning mechanisms.
+Can be reactive or goal-based.
+Adapts to changes in environment.
+Ensures effective decision-making.
+
+🔹 8. Environment of Intelligent Agents
+
+Environment is the surroundings in which an agent operates.
+It can be fully observable or partially observable.
+Types include deterministic or stochastic environments.
+Also classified as static or dynamic.
+Environment affects agent performance.
+
+📘 Problem Solving & Searching Techniques
+🔹 1. Problem Solving & Searching Techniques
+
+Problem solving in AI involves finding solutions using search methods.
+A problem is represented as states and operators.
+Search techniques explore possible paths to reach a goal.
+Used in puzzles, planning, and games.
+Efficient search reduces time and cost.
+
+🔹 2. Problem Characteristics
+
+Problems vary based on structure and complexity.
+They can be deterministic or stochastic.
+May have single or multiple solutions.
+Some are fully observable, others partially observable.
+Characteristics affect choice of algorithm.
+
+🔹 3. Production Systems
+
+Production systems use rules in the form IF–THEN.
+They consist of rules, working memory, and control strategy.
+Rules are applied to solve problems step by step.
+Used in expert systems.
+Provide structured problem-solving.
+
+🔹 4. Control Strategies
+
+Control strategy decides which rule to apply next.
+Guides the search process efficiently.
+Includes forward and backward chaining.
+Helps avoid unnecessary steps.
+Improves performance of production systems.
+
+🔹 5. Breadth First Search (BFS)
+
+BFS explores nodes level by level.
+Uses a queue data structure.
+Guarantees shortest path in unweighted graphs.
+Consumes more memory.
+Complete and optimal.
+
+🔹 6. Depth First Search (DFS)
+
+DFS explores nodes deeply before backtracking.
+Uses stack or recursion.
+Memory efficient compared to BFS.
+May not find optimal solution.
+Can get stuck in loops.
+
+🔹 7. Hill Climbing
+
+Hill climbing is a local search algorithm.
+Moves towards better states based on value.
+Does not consider backtracking.
+Fast but may get stuck in local maxima.
+Used in optimization problems.
+
+🔹 8. Variations of Hill Climbing
+
+Includes simple, steepest-ascent, and stochastic hill climbing.
+Steepest-ascent chooses best neighbor.
+Stochastic selects randomly among better states.
+Random restart helps avoid local maxima.
+Improves performance.
+
+🔹 9. Heuristic Search Techniques
+
+Heuristic search uses domain knowledge.
+Guides search towards goal efficiently.
+Reduces search space.
+Uses evaluation functions.
+Improves speed of solution finding.
+
+🔹 10. Best First Search
+
+Best First Search selects most promising node.
+Uses heuristic function for evaluation.
+Expands nodes with lowest cost estimate.
+Efficient but not always optimal.
+Basis for A* algorithm.
+
+🔹 11. A* Algorithm
+
+A* uses cost function f(n) = g(n) + h(n).
+g(n) is path cost, h(n) is heuristic estimate.
+Combines BFS and heuristic search.
+Complete and optimal if heuristic is admissible.
+Widely used in pathfinding.
+
+🔹 12. Constraint Satisfaction Problem (CSP)
+
+CSP involves variables, domains, and constraints.
+Goal is to assign values satisfying constraints.
+Examples: map coloring, Sudoku.
+Uses backtracking and heuristics.
+Important in AI problem solving.
+
+🔹 13. Means-End Analysis
+
+Means-end analysis reduces difference between current and goal state.
+Breaks problem into sub-problems.
+Applies operators to minimize differences.
+Used in planning systems.
+Improves problem-solving efficiency.
+
+🔹 14. Introduction to Game Playing
+
+Game playing involves decision-making in competitive environments.
+Includes two or more players.
+Requires strategy and evaluation of moves.
+Examples: chess, tic-tac-toe.
+Uses search algorithms.
+
+🔹 15. Min-Max Algorithm
+
+Min-Max is used in two-player games.
+One player maximizes score, other minimizes it.
+Builds game tree for decision-making.
+Assumes opponent plays optimally.
+Helps choose best move.
+
+🔹 16. Alpha-Beta Pruning
+
+Alpha-beta pruning improves Min-Max efficiency.
+Eliminates unnecessary branches.
+Reduces search space.
+Maintains same optimal result.
+Speeds up game tree evaluation.
+
+📘 Knowledge Representation & Logic
+🔹 1. Knowledge Representation
+
+Knowledge representation (KR) is a method to store and organize knowledge in AI.
+It allows machines to understand and reason about information.
+Uses structures like logic, rules, and graphs.
+Helps in decision-making and problem solving.
+Essential for intelligent systems.
+
+🔹 2. First Order Predicate Logic (FOPL)
+
+FOPL represents knowledge using predicates, variables, and quantifiers.
+It expresses relationships between objects.
+Uses symbols like ∀ (for all) and ∃ (exists).
+More powerful than propositional logic.
+Used in AI reasoning systems.
+
+🔹 3. Resolution Principle
+
+Resolution is a rule of inference used in logic.
+It helps prove statements by contradiction.
+Works by combining clauses to derive new clauses.
+Widely used in automated theorem proving.
+Efficient for logical reasoning.
+
+🔹 4. Unification
+
+Unification matches two logical expressions.
+Finds substitutions to make them identical.
+Used in inference and logic programming.
+Essential in resolution process.
+Helps automate reasoning.
+
+🔹 5. Semantic Nets
+
+Semantic networks represent knowledge as graphs.
+Nodes represent concepts, edges represent relationships.
+Easy to visualize connections.
+Used in natural language processing.
+Supports associative reasoning.
+
+🔹 6. Conceptual Dependencies
+
+Conceptual dependencies represent meaning of sentences.
+Focus on actions and relationships between concepts.
+Independent of language structure.
+Used in understanding natural language.
+Improves knowledge representation.
+
+🔹 7. Frames
+
+Frames are data structures for representing knowledge.
+Contain slots and values for attributes.
+Represent stereotypical situations.
+Allow inheritance of properties.
+Used in AI systems.
+
+🔹 8. Scripts
+
+Scripts represent sequences of events.
+Describe typical situations like “going to a restaurant”.
+Help in understanding context and actions.
+Used in natural language processing.
+Improve prediction of events.
+
+🔹 9. Production Rules
+
+Production rules are IF–THEN statements.
+Used for reasoning and decision-making.
+Example: IF condition THEN action.
+Used in expert systems.
+Simple and flexible representation.
+
+🔹 10. Conceptual Graphs
+
+Conceptual graphs represent knowledge in graphical form.
+Include concepts and relationships.
+Similar to semantic networks.
+Used for reasoning and understanding.
+Provide clear visualization.
+
+🔹 11. Programming in Logic (PROLOG)
+
+PROLOG is a logic programming language.
+Based on facts, rules, and queries.
+Uses inference and backtracking.
+Widely used in AI applications.
+Supports symbolic reasoning.
+
+📘 Dealing with Uncertainty & Inconsistencies
+🔹 1. Dealing with Uncertainty and Inconsistencies
+
+AI systems often face incomplete or uncertain information.
+Uncertainty arises due to missing or ambiguous data.
+Inconsistencies occur when conflicting facts exist.
+AI uses probabilistic and logical methods to handle them.
+Ensures better decision-making.
+
+🔹 2. Truth Maintenance System (TMS)
+
+TMS maintains consistency in knowledge bases.
+It tracks dependencies between facts and beliefs.
+Updates or removes incorrect information automatically.
+Helps manage contradictions.
+Used in dynamic AI systems.
+
+🔹 3. Default Reasoning
+
+Default reasoning uses general assumptions in absence of full information.
+Example: “birds can fly” unless specified otherwise.
+Allows reasoning with incomplete data.
+Can handle exceptions effectively.
+Widely used in AI knowledge systems.
+
+🔹 4. Probabilistic Reasoning
+
+Probabilistic reasoning uses probability to handle uncertainty.
+Represents likelihood of events.
+Helps in decision-making under uncertainty.
+Used in prediction and diagnosis systems.
+Provides flexible reasoning.
+
+🔹 5. Bayesian Probabilistic Inference
+
+Uses Bayes’ theorem to update probabilities.
+Combines prior knowledge with new evidence.
+Calculates posterior probability.
+Widely used in machine learning.
+Improves prediction accuracy.
+
+🔹 6. Possible World Representations
+
+Represents different possible states of the world.
+Each world shows a different scenario or outcome.
+Used to handle uncertainty and incomplete knowledge.
+Helps evaluate multiple possibilities.
+Important in logical reasoning.
+
+📘 Natural Language Processing (NLP)
+🔹 1. Understanding Natural Languages
+
+Natural language understanding enables machines to interpret human language.
+It involves syntax, semantics, and context analysis.
+Helps computers understand meaning of text or speech.
+Used in chatbots, translation, and voice assistants.
+Important in AI communication.
+
+🔹 2. Parsing Techniques
+
+Parsing analyzes the grammatical structure of sentences.
+It breaks sentences into components like noun and verb.
+Used to check syntax correctness.
+Types include top-down and bottom-up parsing.
+Essential for language processing.
+
+🔹 3. Context-Free Grammars (CFG)
+
+CFG defines language using production rules.
+It consists of terminals, non-terminals, and rules.
+Used to describe syntax of programming and natural languages.
+Generates parse trees for sentences.
+Widely used in compilers and NLP.
+
+🔹 4. Transformational Grammars
+
+Transformational grammar modifies basic sentence structures.
+Introduced to explain deep and surface structures.
+Applies transformations like passive to active voice.
+Improves language understanding.
+Used in linguistic analysis.
+
+🔹 5. Recursive Transition Networks (RTN)
+
+RTN is a graph-based representation of grammar.
+Nodes represent states and edges represent transitions.
+Supports recursion in language structures.
+Used for parsing complex sentences.
+Extends finite automata.
+
+🔹 6. Augmented Transition Networks (ATN)
+
+ATN is an extension of RTN with added features.
+Includes conditions and actions for parsing.
+Handles complex language constructs.
+More powerful than RTN.
+Used in advanced NLP systems.
+

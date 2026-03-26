@@ -1,0 +1,446 @@
+📘 PHP Fundamentals
+🔹 1. PHP Introduction
+
+PHP (Hypertext Preprocessor) is a server-side scripting language.
+Used to develop dynamic web pages.
+It can be embedded in HTML.
+Widely used for web development.
+Easy to learn and open-source.
+
+🔹 2. Invention and Versions
+
+PHP was created by Rasmus Lerdorf in 1994.
+Initially called “Personal Home Page”.
+Later evolved into “PHP: Hypertext Preprocessor”.
+Versions improved performance and features (PHP 5, 7, 8).
+Modern versions are faster and more secure.
+
+🔹 3. Tools and Software Requirements
+
+PHP requires a web server like Apache.
+Database like MySQL is commonly used.
+Editors like VS Code or Notepad++ are used.
+XAMPP/WAMP provide complete environment.
+Browser is needed to run applications.
+
+🔹 4. PHP with Other Technologies
+
+PHP works with HTML, CSS, and JavaScript.
+Can connect with databases like MySQL.
+Used with frameworks like Laravel.
+Supports APIs and web services.
+Used in full-stack development.
+
+🔹 5. Scope of PHP
+
+PHP is widely used in web development.
+Used for server-side scripting and backend logic.
+Supports e-commerce and CMS systems.
+Can handle forms and sessions.
+Has large community support.
+
+🔹 6. Basic Syntax
+
+PHP code starts with <?php and ends with ?>.
+Statements end with semicolon (;).
+Variables start with $.
+Case-sensitive for variables.
+Can be embedded in HTML.
+
+🔹 7. PHP Variables and Constants
+
+Variables store data and start with $.
+No need to declare data type explicitly.
+Constants are defined using define().
+Constants cannot be changed.
+Used to store fixed values.
+
+🔹 8. Types of Data in PHP
+
+PHP supports int, float, string, and boolean.
+Also includes array and object types.
+NULL represents empty variable.
+Data types are dynamic.
+Useful for flexible programming.
+
+🔹 9. Expressions
+
+Expressions are combinations of values and operators.
+They produce a result after evaluation.
+Example: $a + $b.
+Used in calculations and conditions.
+Basic part of programming.
+
+🔹 10. Scope of Variables
+
+Local variables exist inside functions.
+Global variables exist outside functions.
+Global keyword is used inside functions.
+Scope defines variable accessibility.
+Important for program control.
+
+🔹 11. PHP Operators
+
+Operators perform operations on variables.
+Types include arithmetic, assignment, relational, logical.
+Also includes bitwise, ternary, and MOD operator.
+Used in expressions and conditions.
+Essential for programming logic.
+
+🔹 12. Operator Precedence & Associativity
+
+Precedence defines order of operations.
+Associativity defines direction (left/right).
+Higher precedence executes first.
+Parentheses can change order.
+Important for correct evaluation.
+
+📘 PHP Form Handling
+🔹 1. Handling HTML with PHP
+
+PHP can be embedded within HTML to create dynamic pages.
+It processes user inputs and generates output.
+Used to display dynamic content on web pages.
+HTML forms interact with PHP scripts.
+Essential for web applications.
+
+🔹 2. Capturing Form Data
+
+Form data is captured using $_GET or $_POST.
+These are superglobal arrays in PHP.
+They store user input from forms.
+Used to process and validate data.
+Important for user interaction.
+
+🔹 3. GET Method
+
+GET sends data through URL.
+Data is visible in address bar.
+Suitable for small and non-sensitive data.
+Limited data size.
+Can be bookmarked.
+
+🔹 4. POST Method
+
+POST sends data in HTTP request body.
+Data is not visible in URL.
+Used for sensitive and large data.
+More secure than GET.
+Cannot be bookmarked.
+
+🔹 5. Multi-value Fields
+
+Used when multiple values are selected (checkbox, multi-select).
+Data is sent as an array.
+Accessed using $_POST['name'][].
+Loop is used to process values.
+Useful for forms with multiple inputs.
+
+🔹 6. Redirecting a Form After Submission
+
+PHP uses header("Location: page.php") to redirect.
+Must be called before any output.
+Used after form submission.
+Improves user experience.
+Prevents duplicate submissions.
+
+📘 PHP Conditional Statements & Loops
+🔹 1. PHP Conditional Statements
+
+Conditional statements are used to make decisions.
+They execute code based on conditions.
+Common types: if, else, elseif, switch.
+Used to control program flow.
+Important for logic building.
+
+🔹 2. IF Statement
+
+if executes code when condition is true.
+Syntax: if(condition){}
+Used for simple decision making.
+Can include multiple conditions.
+Basic control structure.
+
+🔹 3. IF-ELSE Statement
+
+if-else provides two choices.
+Executes one block if true, another if false.
+Improves decision-making flexibility.
+Useful in comparisons.
+Widely used in programs.
+
+🔹 4. Nested IF-ELSE
+
+Nested if means an if inside another if.
+Used for multiple conditions checking.
+Helps in complex decision-making.
+Can reduce readability if overused.
+Should be used carefully.
+
+🔹 5. Switch Case
+
+Used for multiple conditions.
+Replaces multiple if-else.
+Each case is matched with a value.
+break stops execution.
+Improves readability.
+
+🔹 6. While Loop
+
+Executes code while condition is true.
+Entry-controlled loop.
+May execute zero times.
+Syntax: while(condition){}
+Used when repetitions unknown.
+
+🔹 7. For Loop
+
+Used when number of iterations is known.
+Syntax: for(init; condition; increment){}
+Compact and easy to use.
+Common in counting loops.
+Widely used in programming.
+
+🔹 8. Do-While Loop
+
+Executes code at least once.
+Exit-controlled loop.
+Condition checked after execution.
+Syntax: do{} while(condition);
+Useful when one execution required.
+
+🔹 9. Goto Statement
+
+Used to jump to a labeled part of code.
+Syntax: goto label;
+Rarely used in modern programming.
+Makes code hard to read.
+Generally avoided.
+
+🔹 10. Break Statement
+
+Used to exit loop or switch.
+Stops execution immediately.
+Used in for, while, switch.
+Helps control loop flow.
+Improves efficiency.
+
+🔹 11. Continue Statement
+
+Skips current iteration of loop.
+Moves to next iteration.
+Does not stop loop completely.
+Useful for skipping conditions.
+Works in all loops.
+
+🔹 12. Exit Statement
+
+Terminates the script execution.
+Syntax: exit();
+Stops program immediately.
+Used in error handling.
+Similar to die().
+
+📘 PHP Functions
+🔹 1. Function
+
+A function is a block of reusable code.
+It performs a specific task.
+Functions help organize programs.
+They reduce code repetition.
+Improve readability and maintainability.
+
+🔹 2. Need of Function
+
+Functions avoid code duplication.
+They make programs modular.
+Help in easy debugging and maintenance.
+Improve code readability.
+Enable reuse of logic.
+
+🔹 3. Declaration and Calling of Function
+
+Functions are declared using function keyword.
+Syntax: function name(){}
+Called by writing function name with ().
+Can be called multiple times.
+Execution starts when called.
+
+🔹 4. PHP Function with Arguments
+
+Functions can accept parameters (inputs).
+Arguments are passed during function call.
+Help in making functions flexible.
+Example: function add($a,$b){}
+Used for dynamic operations.
+
+🔹 5. Default Arguments in Function
+
+Default values are assigned in parameters.
+Used when no value is passed.
+Syntax: function fun($a=10){}
+Prevents errors for missing arguments.
+Makes functions more flexible.
+
+🔹 6. Call by Value
+
+In call by value, copy of variable is passed.
+Original value is not changed.
+Changes occur only inside function.
+Default method in PHP.
+Safe and simple.
+
+🔹 7. Call by Reference
+
+In call by reference, actual variable is passed.
+Uses & symbol in parameter.
+Changes affect original variable.
+Used when modification needed.
+Example: function fun(&$a){}
+
+🔹 8. Scope of Function (Global & Local)
+
+Local variables are declared inside functions.
+Global variables are declared outside functions.
+global keyword is used to access global variables.
+Scope defines variable accessibility.
+Important for memory and control.
+
+📘 String Manipulation & Regular Expressions
+🔹 1. Creating and Accessing String
+
+Strings are created using single or double quotes.
+Example: $str = "Hello";
+Characters can be accessed using index.
+Example: $str[0] gives first character.
+Strings are widely used in PHP programs.
+
+🔹 2. Searching & Replacing String
+
+Searching is done using functions like strpos().
+Replacing uses str_replace().
+Helps find and modify text easily.
+Used in data processing and validation.
+Improves string handling efficiency.
+
+🔹 3. Formatting, Joining & Splitting String
+
+Formatting uses functions like printf() and sprintf().
+Joining strings is done using implode().
+Splitting strings uses explode().
+Useful for data conversion.
+Common in file and input handling.
+
+🔹 4. String Related Library Functions
+
+Common functions include strlen(), strtoupper(), strtolower().
+Also substr(), trim() for string handling.
+These functions simplify string operations.
+Built-in and easy to use.
+Improve coding speed.
+
+🔹 5. Regular Expression (Concept)
+
+Regular expressions are patterns used for matching text.
+Used for validation and searching complex patterns.
+More powerful than normal string functions.
+Useful in emails, passwords validation.
+Widely used in web development.
+
+🔹 6. Advantage of Regular Expression over Inbuilt Functions
+
+Regex can handle complex pattern matching.
+More flexible and powerful than basic functions.
+Can validate formats like email, phone numbers.
+Reduces multiple function usage.
+Improves efficiency in pattern-based tasks.
+
+🔹 7. preg_match() Function
+
+Used to search pattern in string.
+Returns 1 if match found, else 0.
+Syntax: preg_match(pattern, string).
+Common in validation tasks.
+Example: email checking.
+
+🔹 8. preg_replace() Function
+
+Used to replace pattern in string.
+Syntax: preg_replace(pattern, replace, string).
+Replaces matched text with new value.
+Useful for data cleaning.
+Supports complex replacements.
+
+🔹 9. preg_split() Function
+
+Splits string using regex pattern.
+Syntax: preg_split(pattern, string).
+More powerful than explode().
+Used for advanced splitting.
+Handles multiple delimiters.
+
+📘 PHP Arrays
+🔹 1. Array
+
+An array is a collection of multiple values in one variable.
+It stores values of same or different data types.
+Accessed using index or key.
+Helps manage large data easily.
+Widely used in PHP programs.
+
+🔹 2. Anatomy of an Array
+
+An array consists of elements, index/key, and values.
+Index-based arrays use numeric keys.
+Associative arrays use named keys.
+Each element is stored as key-value pair.
+Structure helps in organized data storage.
+
+🔹 3. Creating Indexed Array
+
+Indexed arrays use numeric indexes starting from 0.
+Created using array() or [].
+Example: $arr = array(1,2,3);
+Values accessed using index.
+Simple and commonly used.
+
+🔹 4. Creating Associative Array
+
+Associative arrays use key-value pairs.
+Keys are user-defined strings.
+Example: $arr = array("name"=>"Ram");
+Useful for structured data.
+Improves readability.
+
+🔹 5. Accessing Array
+
+Array elements accessed using index or key.
+Example: $arr[0] or $arr["name"].
+Used to retrieve or update values.
+Supports dynamic operations.
+Essential for data handling.
+
+🔹 6. Looping with Indexed Array
+
+for loop is commonly used.
+Uses index to access elements.
+Example: for($i=0;$i<count($arr);$i++)
+Useful when index is needed.
+Efficient for numeric arrays.
+
+🔹 7. Looping with Associative Array (each() & foreach())
+
+foreach() is widely used for associative arrays.
+It accesses key and value easily.
+Syntax: foreach($arr as $k=>$v)
+each() returns key-value pair (deprecated).
+Simplifies array traversal.
+
+🔹 8. Useful Array Library Functions
+
+Common functions: count(), sort(), array_push().
+Also array_pop(), array_merge().
+Used for adding, removing, and sorting data.
+Simplify array operations.
+Improve coding efficiency.
+

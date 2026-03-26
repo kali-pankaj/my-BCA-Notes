@@ -1,0 +1,317 @@
+📘 Computer Graphics – Short Answers
+🔹 1. Basic Elements of Computer Graphics
+
+The basic elements of computer graphics include points, lines, curves, and polygons.
+Points represent a single location, while lines connect two points.
+Curves and polygons are used to create complex shapes and objects.
+Color, texture, and lighting enhance the appearance of graphics.
+These elements together form images and visual representations.
+
+🔹 2. Applications of Computer Graphics
+
+Computer graphics are widely used in fields like entertainment, education, engineering, and medicine.
+They are used in movies, video games, animations, and virtual reality.
+In engineering, graphics help in CAD design and modeling.
+In medicine, they assist in imaging techniques like CT scans and MRI.
+They also support data visualization and user interface design.
+
+📘 Computer Graphics – Hardware & Devices
+🔹 1. Graphics Hardware
+
+Graphics hardware includes components used to generate and display images.
+The main component is the GPU (Graphics Processing Unit) which processes graphical data.
+It also includes video memory (VRAM), display controllers, and monitors.
+Graphics hardware improves rendering speed and image quality.
+It is essential for applications like gaming, animation, and CAD.
+
+🔹 2. Architecture of Raster Scan Display
+
+Raster scan displays use a grid of pixels to form images.
+The electron beam scans the screen line by line from top to bottom.
+Pixel intensity and color are stored in a frame buffer.
+It supports complex images with shading and colors.
+Example: Television and modern computer monitors.
+
+🔹 3. Architecture of Random Scan Display
+
+Random scan displays draw images by directly tracing lines on the screen.
+The electron beam moves only where drawing is required.
+It is mainly used for line drawings and wireframe models.
+It provides high resolution for lines but cannot display filled images easily.
+Example: Vector displays used in early CAD systems.
+
+🔹 4. Input Devices
+
+Input devices are used to give commands and data to the computer.
+Common devices include keyboard, mouse, light pen, joystick, and scanner.
+In graphics, devices like digitizers and touch screens are also used.
+They help in drawing, selecting, and interacting with graphical objects.
+They are essential for user interaction in graphics systems.
+
+🔹 5. Output Devices
+
+Output devices display the processed graphical data to users.
+Common devices include monitors, printers, and plotters.
+Monitors show images on screen, while printers produce hard copies.
+Plotters are used for high-quality large drawings like maps and designs.
+These devices present visual results of computer graphics.
+
+📘 Fundamental Techniques in Computer Graphics
+🔹 1. Fundamental Techniques in Graphics
+
+Fundamental techniques include algorithms for drawing, filling, transforming, and viewing objects.
+They help in converting mathematical descriptions into visual images.
+Common techniques include scan conversion, clipping, and transformations.
+These techniques improve efficiency and accuracy of graphics rendering.
+They are essential for building graphical systems.
+
+🔹 2. Raster Scan Line
+
+Raster scan line is a technique where the screen is scanned line by line.
+Each horizontal line of pixels is refreshed sequentially.
+Used in raster displays to generate images.
+It helps in rendering filled areas and shading.
+Widely used in modern graphics systems.
+
+🔹 3. Circle and Ellipse Drawing
+
+Circles and ellipses are drawn using algorithms like Midpoint and Bresenham.
+These algorithms calculate pixel positions efficiently.
+They reduce computation using symmetry properties.
+Used in graphics applications for smooth curves.
+They improve speed and accuracy of rendering.
+
+🔹 4. Thick Primitives
+
+Thick primitives are graphical objects with width (not just thin lines).
+They are created by drawing multiple parallel lines or using pixel expansion.
+Used for better visibility in diagrams and designs.
+Important in CAD and UI design.
+They enhance visual clarity.
+
+🔹 5. Polygon Filling
+
+Polygon filling is the process of coloring the interior of a polygon.
+Algorithms include scan-line fill and boundary-fill.
+It determines which pixels lie inside the polygon.
+Used in rendering solid objects.
+Important for realistic graphics display.
+
+🔹 6. Line and Polygon Clipping
+
+Clipping removes parts of objects outside a viewing area.
+Line clipping uses algorithms like Cohen-Sutherland.
+Polygon clipping uses Sutherland–Hodgman algorithm.
+It improves efficiency by displaying only visible portions.
+Essential for windowing systems.
+
+🔹 7. 2D Geometric Transformations
+
+2D transformations include translation, rotation, scaling, reflection, and shearing.
+They modify position, size, and orientation of objects.
+Performed using matrix operations.
+Used in animation and modeling.
+They help in manipulating 2D graphics objects.
+
+🔹 8. 3D Geometric Transformations
+
+3D transformations extend 2D transformations into three dimensions.
+Include translation, rotation (about axes), scaling, and reflection.
+They use 3D matrices for calculations.
+Used in 3D modeling, games, and simulations.
+They provide realistic object manipulation.
+
+🔹 9. 2D and 3D Viewing Transformations
+
+Viewing transformation converts world coordinates into screen coordinates.
+It defines how objects are viewed on display devices.
+Includes viewing pipeline stages like projection and clipping.
+Helps in positioning camera and objects.
+Essential for rendering scenes correctly.
+
+🔹 10. Projections (Parallel & Perspective)
+
+Projection converts 3D objects into 2D view.
+Parallel projection keeps parallel lines parallel (no depth effect).
+Perspective projection creates realistic view with depth.
+Objects appear smaller as distance increases.
+Used in engineering (parallel) and games (perspective).
+
+🔹 11. Vanishing Points
+
+Vanishing point is where parallel lines appear to meet in perspective view.
+It creates a sense of depth and realism.
+Used in perspective projection.
+Objects farther away converge toward this point.
+Common in drawing, architecture, and 3D graphics.
+
+📘 Geometric Modeling & Curves/Surfaces
+🔹 1. Geometric Modeling
+
+Geometric modeling is the mathematical representation of objects in computer graphics.
+It defines shape, size, and structure using points, lines, curves, and surfaces.
+It is widely used in CAD, animation, and 3D design.
+Models can be wireframe, surface, or solid models.
+It helps in visualization and simulation of real-world objects.
+
+🔹 2. Types of Geometric Models
+
+There are three main types: wireframe, surface, and solid models.
+Wireframe represents only edges and vertices.
+Surface models represent outer surfaces of objects.
+Solid models represent complete objects with volume.
+Each type differs in complexity and realism.
+
+🔹 3. Representing Curves
+
+Curves are represented using mathematical equations.
+Common methods include parametric and implicit representations.
+Parametric curves use equations like x(t), y(t).
+Examples include Bezier curves and B-spline curves.
+They are used for smooth and flexible shape design.
+
+🔹 4. Bezier Curves
+
+Bezier curves are defined using control points.
+They provide smooth and flexible curve shapes.
+The curve lies within the convex hull of control points.
+Widely used in graphics, animation, and font design.
+They are easy to compute and modify.
+
+🔹 5. B-Spline Curves
+
+B-Spline curves are more flexible than Bezier curves.
+They use multiple control points with local control.
+Changing one point affects only part of the curve.
+They provide smooth and continuous curves.
+Used in CAD and advanced modeling systems.
+
+🔹 6. Representing Surfaces
+
+Surfaces extend curves into 3D space.
+They are represented using parametric equations like x(u,v), y(u,v), z(u,v).
+Common types include Bezier surfaces and B-spline surfaces.
+They define the outer shape of 3D objects.
+Used in animation, modeling, and simulation.
+
+🔹 7. Bezier Surfaces
+
+Bezier surfaces are formed by extending Bezier curves in two directions.
+They use a grid of control points.
+They provide smooth surface representation.
+Widely used in car design and animation.
+Easy to implement but limited flexibility.
+
+🔹 8. B-Spline Surfaces
+
+B-Spline surfaces offer better control than Bezier surfaces.
+They allow local modification of surface shape.
+They provide smooth and continuous surfaces.
+Used in complex 3D modeling applications.
+More flexible and efficient for large designs.
+
+📘 Visible Surface Determination & Hidden Surface Elimination
+🔹 1. Visible Surface Determination
+
+Visible surface determination is the process of identifying which parts of objects are visible to the viewer.
+In 3D scenes, some surfaces are hidden behind others.
+This technique ensures only visible parts are displayed.
+It improves realism and reduces unnecessary rendering.
+It is essential in 3D graphics and visualization.
+
+🔹 2. Hidden Surface Elimination
+
+Hidden surface elimination removes surfaces that are not visible in a scene.
+It prevents drawing of hidden or obscured parts.
+This increases efficiency and improves image clarity.
+Used in rendering complex 3D objects.
+It is also called hidden surface removal.
+
+🔹 3. Back-Face Detection Method
+
+Back-face detection identifies and removes surfaces facing away from the viewer.
+It uses the surface normal to determine visibility.
+If the surface faces opposite to the viewer, it is not displayed.
+It is simple and fast.
+Mainly used for convex objects.
+
+🔹 4. Z-Buffer Algorithm
+
+Z-buffer algorithm stores depth (z-value) for each pixel.
+It compares depths to determine which surface is closer.
+Only the nearest surface is displayed.
+It is widely used in modern graphics systems.
+It is simple and efficient but requires more memory.
+
+🔹 5. Scan-Line Algorithm
+
+Scan-line algorithm processes one horizontal line at a time.
+It determines visible surfaces along each scan line.
+It reduces computations by working line by line.
+Used for polygon filling and visibility detection.
+It improves rendering efficiency.
+
+🔹 6. Painter’s Algorithm
+
+Painter’s algorithm draws objects from back to front.
+Farther objects are drawn first, closer objects later.
+Closer objects overwrite distant ones.
+It is simple but may fail with overlapping surfaces.
+Also called depth sorting algorithm.
+
+🔹 7. Depth Sorting Method
+
+Depth sorting arranges objects based on their distance from the viewer.
+Objects are drawn in order from farthest to nearest.
+It is similar to Painter’s algorithm.
+Helps in visibility determination.
+May require additional checks for accuracy.
+
+🔹 8. Area Subdivision Method
+
+Area subdivision divides the viewing area into smaller regions.
+It determines visibility within each region.
+Used for complex scenes with multiple objects.
+Improves accuracy of hidden surface removal.
+Based on recursive subdivision.
+
+📘 Surface Rendering, Illumination, Color & Animation
+🔹 1. Surface Rendering
+
+Surface rendering is the process of displaying a 3D object with realistic appearance.
+It includes adding color, texture, lighting, and shading to surfaces.
+Rendering converts geometric models into 2D images.
+Techniques include wireframe, surface shading, and ray tracing.
+It improves visual quality and realism.
+
+🔹 2. Illumination Models
+
+Illumination models describe how light interacts with surfaces.
+They calculate intensity based on light source, surface, and viewer position.
+Common components include ambient, diffuse, and specular reflection.
+They help simulate realistic lighting effects.
+Used in rendering and visualization.
+
+🔹 3. Shading Models
+
+Shading models determine how color is applied across a surface.
+Flat shading gives one color per polygon.
+Gouraud shading interpolates colors across vertices.
+Phong shading provides smooth and realistic highlights.
+They improve image smoothness and realism.
+
+🔹 4. Basic Color Models
+
+Color models represent colors in numerical form.
+Common models include RGB, CMY/CMYK, and HSV.
+RGB is used in displays, while CMYK is used in printing.
+HSV represents color in terms of hue, saturation, and value.
+They help in accurate color representation.
+
+🔹 5. Computer Animation
+
+Computer animation is the technique of creating moving images using graphics.
+It involves displaying a sequence of frames over time.
+Techniques include keyframe animation and motion capture.
+Used in movies, games, simulations, and education.
+It enhances visualization and user experience.
